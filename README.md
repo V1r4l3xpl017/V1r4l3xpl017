@@ -17,7 +17,7 @@ Developer and DevSecOps turned to offensive security. Years of shipping web apps
 
 ---
 <p align="center">
-  <img src="assets/test-terminal.svg" alt="Terminal session in three commands. cat toc.txt lists the sections. cat stats.txt: certs: Penetration Testing, CESAR School + Tempest; studying: CPTS (HTB); bugbounty: Hackerone, Bughunt; ctfs: HTB and Hacking Club; cves: 0 (first one goes to security-advisories after the fix). cat interests.txt: Web &amp; API Security; Active Directory; Wi-Fi Security; Bug Bounty &amp; Disclosure. cat services.txt: Web &amp; API Pentest; Active Directory Pentest; Wi-Fi Assessment; Secure Code Review; Cloud &amp; Infra Hardening; Report &amp; Retest. All scoped and authorized in writing before any test." />
+  <img src="assets/test-terminal.svg" alt="Terminal session in three commands. cat toc.txt lists the sections. cat stats.txt: certs: Penetration Testing, CESAR School + Tempest; studying: CPTS (HTB); bugbounty: Hackerone, Bughunt; ctfs: HTB and Hacking Club; cves: 4 . cat interests.txt: Web &amp; API Security; Active Directory; Wi-Fi Security; Bug Bounty &amp; Disclosure. cat services.txt: Web &amp; API Pentest; Active Directory Pentest; Wi-Fi Assessment; Secure Code Review; Cloud &amp; Infra Hardening; Report &amp; Retest. All scoped and authorized in writing before any test." />
 </p>
 
 <h2 align="center"><img src="assets/headers/arsenal.svg" alt="arsenal.sh" width="700"></h2>
